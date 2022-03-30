@@ -2,4 +2,10 @@
 
 The purpose of this repository is to document a standardized communication protocol over LoRa radio for robot communication.
 
-## Test
+## List of message types
+
+`01`
+`01`
+`01`
+`01`
+
